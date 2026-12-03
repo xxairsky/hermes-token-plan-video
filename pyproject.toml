@@ -1,0 +1,9 @@
+[project]
+name = "token-plan-video"
+version = "1.0.0"
+description = "Hermes Agent video-generation backend: Aliyun Bailian Token Plan wan3.0-video (Wan 3.0 All-in-One)"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

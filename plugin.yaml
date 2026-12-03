@@ -1,0 +1,10 @@
+name: token-plan-video
+version: 1.0.0
+description: "Aliyun Bailian Token Plan video generation (wan3.0-video All-in-One) via the async task API; reuses the account's Token Plan sk-sp- key, billed as subscription Credits."
+author: xxairsky
+kind: backend
+manifest_version: 2
+api_version: 1
+requires_hermes: ">=0.23.0"
+license: MIT
+tags: [video, alibaba, token-plan, wan]
