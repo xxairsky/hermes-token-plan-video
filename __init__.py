@@ -48,10 +48,12 @@ _KEY_NAMES = (
     "TOKEN_PLAN_API_KEY",
 )
 
-# CN Token Plan host (same family as the chat/TTS endpoints). The help-docs
-# domain is kept as an automatic fallback for network/404-level failures only.
-_DEFAULT_BASE_URL = "https://token-plan.maas.qianwenaiapi.com"
-_FALLBACK_BASE_URL = "https://token-plan.cn-beijing.maas.aliyuncs.com"
+# Primary: Alibaba Cloud's official CN Token Plan API host on aliyuncs.com — the SAME host
+# Hermes core's alibaba-token-plan-cn provider uses (plugins/model-providers/alibaba/__init__.py).
+# Fallback: the Qwen platform's Token Plan host (documented at platform.qianwenai.com). Both are
+# Alibaba-operated. Domain fallback only on network/404-class failures, never auth/parameter errors.
+_DEFAULT_BASE_URL = "https://token-plan.cn-beijing.maas.aliyuncs.com"
+_FALLBACK_BASE_URL = "https://token-plan.maas.qianwenaiapi.com"
 _SUBMIT_PATH = "/api/v1/services/aigc/video-generation/video-synthesis"
 _TASK_PATH = "/api/v1/tasks/{task_id}"
 

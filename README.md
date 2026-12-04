@@ -92,8 +92,11 @@ media delivery, falling back to the URL if the download fails.
 ## Disclosure
 
 - Sends the prompt and any reference-media URLs, with the account's Token Plan key,
-  to Alibaba's fixed China Token Plan hosts (`token-plan.maas.qianwenaiapi.com`,
-  fallback `token-plan.cn-beijing.maas.aliyuncs.com`).
+  to Alibaba Cloud's official China Token Plan host `token-plan.cn-beijing.maas.aliyuncs.com`
+  (the same `aliyuncs.com` host Hermes core's own `alibaba-token-plan-cn` provider uses),
+  falling back only on network/404-class errors to the Qwen platform host
+  `token-plan.maas.qianwenaiapi.com` (documented at `platform.qianwenai.com`). Both hosts are
+  Alibaba-operated; the primary is the `aliyuncs.com` domain recognized by Hermes core.
 - Downloads the generated video to the local Hermes cache.
 - Keys are read through Hermes's secret API; nothing is logged or persisted by the plugin.
 - No telemetry, no pay-as-you-go fallback, no automatic model substitution.
